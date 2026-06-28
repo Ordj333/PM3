@@ -1,0 +1,14 @@
+.DS_Store
+
+# Visual Studio
+.vs/
+
+# Build output
+bin/
+obj/
+
+# Runtime logs
+*.log
+
+# Accidentally created URL-like directory
+/https:/
