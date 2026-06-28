@@ -1,8 +1,5 @@
 .DS_Store
 
-# Visual Studio
-.vs/
-
 # Build output
 bin/
 obj/

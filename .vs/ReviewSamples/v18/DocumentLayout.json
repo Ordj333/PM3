@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Timur\\OneDrive\\Desktop\\PM3\\DKIP.PP.03-projectForWork-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82F3446E-2316-4B73-B1CF-ED8AFBDA20E4}|ReviewSamples.csproj|c:\\users\\timur\\onedrive\\desktop\\pm3\\dkip.pp.03-projectforwork-main\\modules\\variants\\variant03_schooljournalbad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F3446E-2316-4B73-B1CF-ED8AFBDA20E4}|ReviewSamples.csproj|solutionrelative:modules\\variants\\variant03_schooljournalbad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F3446E-2316-4B73-B1CF-ED8AFBDA20E4}|ReviewSamples.csproj|c:\\users\\timur\\onedrive\\desktop\\pm3\\dkip.pp.03-projectforwork-main\\modules\\variants\\variant01_librarybad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F3446E-2316-4B73-B1CF-ED8AFBDA20E4}|ReviewSamples.csproj|solutionrelative:modules\\variants\\variant01_librarybad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F3446E-2316-4B73-B1CF-ED8AFBDA20E4}|ReviewSamples.csproj|c:\\users\\timur\\onedrive\\desktop\\pm3\\dkip.pp.03-projectforwork-main\\modules\\variants\\variant04_autoservicebad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F3446E-2316-4B73-B1CF-ED8AFBDA20E4}|ReviewSamples.csproj|solutionrelative:modules\\variants\\variant04_autoservicebad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Variant03_SchoolJournalBad.cs",
+              "DocumentMoniker": "C:\\Users\\Timur\\OneDrive\\Desktop\\PM3\\DKIP.PP.03-projectForWork-main\\Modules\\Variants\\Variant03_SchoolJournalBad.cs",
+              "RelativeDocumentMoniker": "Modules\\Variants\\Variant03_SchoolJournalBad.cs",
+              "ToolTip": "C:\\Users\\Timur\\OneDrive\\Desktop\\PM3\\DKIP.PP.03-projectForWork-main\\Modules\\Variants\\Variant03_SchoolJournalBad.cs",
+              "RelativeToolTip": "Modules\\Variants\\Variant03_SchoolJournalBad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T21:45:19.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Variant01_LibraryBad.cs",
+              "DocumentMoniker": "C:\\Users\\Timur\\OneDrive\\Desktop\\PM3\\DKIP.PP.03-projectForWork-main\\Modules\\Variants\\Variant01_LibraryBad.cs",
+              "RelativeDocumentMoniker": "Modules\\Variants\\Variant01_LibraryBad.cs",
+              "ToolTip": "C:\\Users\\Timur\\OneDrive\\Desktop\\PM3\\DKIP.PP.03-projectForWork-main\\Modules\\Variants\\Variant01_LibraryBad.cs",
+              "RelativeToolTip": "Modules\\Variants\\Variant01_LibraryBad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T21:45:18.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Variant04_AutoServiceBad.cs",
+              "DocumentMoniker": "C:\\Users\\Timur\\OneDrive\\Desktop\\PM3\\DKIP.PP.03-projectForWork-main\\Modules\\Variants\\Variant04_AutoServiceBad.cs",
+              "RelativeDocumentMoniker": "Modules\\Variants\\Variant04_AutoServiceBad.cs",
+              "ToolTip": "C:\\Users\\Timur\\OneDrive\\Desktop\\PM3\\DKIP.PP.03-projectForWork-main\\Modules\\Variants\\Variant04_AutoServiceBad.cs",
+              "RelativeToolTip": "Modules\\Variants\\Variant04_AutoServiceBad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T21:45:11.12Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
